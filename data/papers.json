@@ -460,7 +460,7 @@
   "cites": 8,
   "selected": true,
   "rank": 7,
-  "project": ""
+  "project": "https://github.com/liuzhongqi1/PBNet"
  },
  {
   "title": "MEF-GD: Multimodal Enhancement and Fusion Network for Garment Designer",
@@ -796,7 +796,7 @@
   "cites": 0,
   "selected": true,
   "rank": 4,
-  "project": ""
+  "project": "https://github.com/liuzhongqi1/STFNet"
  },
  {
   "title": "Infrared Small Target Detection with Scale and Location Sensitivity",
